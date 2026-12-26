@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#141619"/>
+  <!-- Isometric Minecraft Java Edition grass block with pixelated facets -->
+  <polygon points="32,10 54,22 32,34 10,22" fill="#63A83B"/>
+  <polygon points="32,10 43,16 32,22 21,16" fill="#73BC47"/>
+  <polygon points="21,16 32,22 21,28 10,22" fill="#579B32"/>
+  <polygon points="43,16 54,22 43,28 32,22" fill="#6BB242"/>
+  <polygon points="32,22 43,28 32,34 21,28" fill="#5CA436"/>
+  <!-- Left dirt face -->
+  <polygon points="10,22 32,34 32,54 10,42" fill="#6C4A2E"/>
+  <polygon points="10,22 32,34 32,40 28,38 28,42 23,39 23,36 18,33 18,37 14,35 14,30 10,28" fill="#468529"/>
+  <rect x="14" y="37" width="4" height="4" fill="#51351F"/>
+  <rect x="22" y="42" width="4" height="4" fill="#7C7772"/>
+  <rect x="25" y="47" width="4" height="4" fill="#563922"/>
+  <rect x="17" y="43" width="3" height="3" fill="#8A603C"/>
+  <!-- Right dirt face -->
+  <polygon points="54,22 32,34 32,54 54,42" fill="#8E623C"/>
+  <polygon points="54,22 32,34 32,40 36,38 36,42 41,39 41,36 46,33 46,37 50,35 50,30 54,28" fill="#5DA83A"/>
+  <rect x="44" y="38" width="4" height="4" fill="#734E2E"/>
+  <rect x="36" y="43" width="4" height="4" fill="#9A948D"/>
+  <rect x="41" y="45" width="4" height="4" fill="#A5754A"/>
+  <rect x="34" y="48" width="3" height="3" fill="#6B482B"/>
+</svg>

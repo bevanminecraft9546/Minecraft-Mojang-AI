@@ -1,0 +1,6 @@
+{
+  "name": "Minecraft Mojang AI",
+  "description": "Windows desktop-style AI companion for Minecraft Java and Bedrock players with streaming chat, command builder, crafting recipe studio, and build blueprint planner.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

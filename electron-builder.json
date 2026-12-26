@@ -1,0 +1,45 @@
+{
+  "appId": "com.mojangai.windows",
+  "productName": "Minecraft Mojang AI",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "package.json",
+    "electron/**/*",
+    "dist/**/*",
+    "public/app.ico"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "public/app.ico",
+    "requestedExecutionLevel": "asInvoker",
+    "artifactName": "Minecraft Mojang AI Setup.exe"
+  },
+  "mac": {
+    "target": ["dmg"],
+    "icon": "public/pwa-512x512.png",
+    "category": "public.app-category.games",
+    "artifactName": "Minecraft Mojang AI.dmg"
+  },
+  "linux": {
+    "target": ["AppImage"],
+    "icon": "public/pwa-512x512.png",
+    "category": "Game",
+    "artifactName": "Minecraft-Mojang-AI.AppImage"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Minecraft Mojang AI",
+    "uninstallDisplayName": "Minecraft Mojang AI"
+  }
+}
