@@ -5,7 +5,10 @@ import { buildWindowsExe } from "./peBuilder.ts";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const PUBLIC_DIR = path.resolve(__dirname, "..", "public");
+const ROOT_DIR = fs.existsSync(path.join(__dirname, "public"))
+  ? __dirname
+  : path.resolve(__dirname, "..");
+const PUBLIC_DIR = path.join(ROOT_DIR, "public");
 
 export const DEFAULT_APP_URL =
   "https://ais-pre-yjufutpr5auqhluxdicqhp-1046694243909.asia-northeast1.run.app";

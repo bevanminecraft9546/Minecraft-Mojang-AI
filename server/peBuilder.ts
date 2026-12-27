@@ -4,8 +4,11 @@ import { fileURLToPath } from "url";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
-const STUB_BIN_PATH = path.join(__dirname, "win_stub", "stub.bin");
-const APP_ICO_PATH = path.resolve(__dirname, "..", "public", "app.ico");
+const ROOT_DIR = fs.existsSync(path.join(__dirname, "public"))
+  ? __dirname
+  : path.resolve(__dirname, "..");
+const STUB_BIN_PATH = path.join(ROOT_DIR, "server", "win_stub", "stub.bin");
+const APP_ICO_PATH = path.join(ROOT_DIR, "public", "app.ico");
 
 const SECTION_ALIGNMENT = 0x1000;
 const FILE_ALIGNMENT = 0x0200;
